@@ -1,0 +1,248 @@
+/*---------CÓDIGO PACVIDBlog---------*/
+/*====================================|
+|           view_3318 = Tabla                        |
+|         view_3356 = TablaAdmin                |
+|           view_3320 = Form                        |
+|           view_3506 = FormAdmin              |
+|====================================*/
+/*--Contenedor--*/
+#view_3318,
+#view_3356 {
+  background-color: #3c2f2f;
+  color: #fff4e6;
+  border-radius: 12px;
+  padding: 9px;
+  max-width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+/*--Tabla--*/
+#view_3318 table,
+#view_3356 table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 17px;
+  color: #f8fafc;
+}
+#view_3318 .kn-table-wrapper,
+#view_3356 .kn-table-wrapper {
+  display: flex;
+  justify-content: center;
+}
+#view_3318 table td,
+#view_3318 table th,
+#view_3356 table td,
+#view_3356 table th {
+  font-weight: bold;
+}
+/* Quitar bordes en las esquinas*/
+#view_3318 thead th:first-child,
+#view_3356 thead th:first-child {
+  border-top-left-radius: 12px;
+  border-left: none;
+  border-top: none;
+}
+#view_3318 thead th:last-child,
+#view_3356 thead th:last-child {
+  border-top-right-radius: 12px;
+  border-right: none;
+  border-top: none;
+}
+#view_3318 tbody tr:last-child td:first-child,
+#view_3356 tbody tr:last-child td:first-child {
+  border-bottom-left-radius: 12px;
+  border-left: none;
+  border-bottom: none;
+}
+#view_3318 tbody tr:last-child td:last-child,
+#view_3356 tbody tr:last-child td:last-child {
+  border-bottom-right-radius: 12px;
+  border-right: none;
+  border-bottom: none;
+}
+
+/*--Encabezados--*/
+#view_3318 thead th,
+#view_3356 thead th {
+  background-color: #854442;
+  color: #fff4e6;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 10px;
+  border-bottom: 1px solid #3c2f2f;
+  pointer-events: none;
+  cursor: default;
+}
+
+/*--Celdas--*/
+#view_3318 tbody td,
+#view_3356 tbody td {
+  background-color: #dfcbb9;
+  color: #3c2f2f;
+  padding: 10px;
+  border-bottom: 1px solid #dfcbb9;
+  vertical-align: middle;
+}
+/*Filas Alternas*/
+#view_3318 tbody tr:nth-child(even) td,
+#view_3356 tbody tr:nth-child(even) td {
+  background-color: #dfcbb9;
+}
+/*Hover*/
+#view_3318 tbody tr:hover td,
+#view_3356 tbody tr:hover td  {
+  background-color: #fff4e6;
+}
+
+/*--Botones--*/
+#view_3318 .kn-button,
+#view_3356 .kn-button {
+  background-color: #3c2f2f;
+  color: #fff4e6;
+  border-radius: 6px;
+}
+/* Link de archivo como botón */
+#view_3318 tbody td:nth-child(2) a,
+#view_3356 tbody td:nth-child(2) a {
+  display: inline-block;
+  background-color: #3c2f2f;
+  color: #fff4e6;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0;
+  font-weight: 500;
+  text-decoration: none;
+}
+/* Link de archivo como botón hover*/
+#view_3318 tbody td a:hover,
+#view_3356 tbody td a:hover {
+  background-color: #854442;
+  color: #fff4e6;
+}
+/* Centrar contenido de la columna 2 */
+#view_3318 tbody td:nth-child(2),
+#view_3356 tbody td:nth-child(2) {
+  text-align: center;
+  vertical-align: middle;
+}
+/*Texto del botón*/
+#view_3318 tbody td:nth-child(2) a::after,
+#view_3356 tbody td:nth-child(2) a::after {
+  content: "Ver archivo";
+  font-size: 16px;
+  font-weight: bold;
+}
+
+/*--Form--*/
+#view_3320,
+#view_3506 {
+  background-color: #dfcbb9;
+  color: #3c2f2f;
+  font-weight: bold;
+  font-size: 16px;
+  padding: 9px;
+  width: 100% !important;
+  max-width: 70% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  border: 12px solid #3c2f2f;
+  border-radius: 20px;
+  overflow: hidden;
+}
+/*Cambia el color del botón summit*/
+#view_3320 .kn-submit button,
+#view_3506 .kn-submit button {
+  background-color: #3c2f2f !important;
+  color: #fff4e6 !important;
+  border-radius: 6px;
+  font-weight: 600;
+}
+#view_3320 .kn-submit button:hover,
+#view_3506 .kn-submit button:hover {
+  background-color: #854442 !important;
+  color: #fff4e6 !important;
+}
+/*Subir archivo*/
+#view_3320 .kn-file-upload,
+#view_3506 .kn-file-upload  {
+  border: 2px dashed #3c2f2f !important;
+  border-radius: 10px !important;
+  padding: 9px;
+}
+#view_3320 input[type="file"]::file-selector-button,
+#view_3506 input[type="file"]::file-selector-button {
+  background-color: #3c2f2f;
+  color: #fff4e6;
+  border-radius: 6px;
+  border: none;
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+#view_3320 input[type="file"]::file-selector-button:hover,
+#view_3506 input[type="file"]::file-selector-button:hover  {
+  background-color: #854442;
+}
+/*Text box*/
+#view_3320 input[type="text"],
+#view_3320 select,
+#view_3506 input[type="text"],
+#view_3506 select {
+  border: 2px solid #3c2f2f;
+  border-radius: 6px;
+}
+#view_3320 input:focus,
+#view_3320 select:focus,
+#view_3506 input:focus,
+#view_3506 select:focus {
+  border: 2px solid #854442 !important;
+  outline: none !important;
+  box-shadow: 0 0 0 2px rgba(133, 68, 66, 0.404);
+}
+
+/*--Frase--*/
+/*--Contenedor--*/
+#view_3488,
+#view_3489 {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 70%;
+  margin-left: auto;
+  margin-right: auto;
+}
+/*--Tabla--*/
+#view_3488 table,
+#view_3489 table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 36px;
+  font-style: italic;
+  font-family: "Georgia", "Times New Roman", serif;
+  font-weight: bolder;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.4);
+  color: #3c2f2f;
+}
+#view_3488 .kn-grid-summary,
+#view_3488 .kn-entries-summary,
+#view_3489 .kn-grid-summary,
+#view_3489 .kn-entries-summary {
+  display: none;
+}
+/*--Encabezados--*/
+#view_3488 thead,
+#view_3489 thead {
+  display: none;
+}
+/*--Celda--*/
+#view_3488 td,
+#view_3489 td {
+  background-color: #ffffff;
+  padding: 10px;
+  border-bottom: 1px solid #ffffff;
+  vertical-align: middle;
+  text-align: center;
+}
